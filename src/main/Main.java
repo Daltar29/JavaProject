@@ -1,3 +1,8 @@
+package main;
+
+import user.User;
+import user.UserManager;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -7,9 +12,9 @@ public class Main {
         UserManager userManager = new UserManager();
         List<User> users = new ArrayList<>();
 
-        System.out.println("=== CREATE 5 USERS ===");
+        System.out.println("=== CREATE 3 USERS ===");
 
-        for (int i = 0; i < 5; i++) {
+        for (int i = 0; i < 3; i++) {
             System.out.println("\nCreating user #" + (i + 1));
             User user = userManager.createUserFromInput(users);
             users.add(user);

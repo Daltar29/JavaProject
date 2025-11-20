@@ -1,11 +1,11 @@
+package user;
+
 public class User {
 
-    // --- Atribuire informatii  ---
-    private int id;
-    private String name;
-    private int age;
+    private final int id;
+    private final String name;
+    private final int age;
     private double balance;
-
 
     public User(int id, String name, int age, double balance) {
         this.id = id;
@@ -14,34 +14,19 @@ public class User {
         this.balance = balance;
     }
 
-    // --- Getters ---
-    public int getId() {
-        return id;
-    }
+    public int getId() { return id; }
+    public String getName() { return name; }
+    public int getAge() { return age; }
+    public double getBalance() { return balance; }
 
-    public String getName() {
-        return name;
-    }
-
-    public int getAge() {
-        return age;
-    }
-
-    public double getBalance() {
-        return balance;
-    }
-
-    // --- Setters ---
     public void setBalance(double balance) {
         this.balance = balance;
     }
 
-    // --- Metodă utilă ---
     public void updateBalance(double amount) {
         this.balance += amount;
     }
 
-    // --- Afisare obiect ---
     @Override
     public String toString() {
         return "User{" +
